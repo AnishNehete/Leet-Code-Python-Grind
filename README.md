@@ -234,4 +234,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0183-customers-who-never-order](https://github.com/AnishNehete/Leet-Code-Python-Grind/tree/main/0183-customers-who-never-order/) | Easy |
+| [1527-patients-with-a-condition](https://github.com/AnishNehete/Leet-Code-Python-Grind/tree/main/1527-patients-with-a-condition/) | Easy |
 <!---LeetCode Topics End-->
