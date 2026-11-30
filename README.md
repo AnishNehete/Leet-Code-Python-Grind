@@ -233,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0176-second-highest-salary](https://github.com/AnishNehete/Leet-Code-Python-Grind/tree/main/0176-second-highest-salary/) | Medium |
 | [0183-customers-who-never-order](https://github.com/AnishNehete/Leet-Code-Python-Grind/tree/main/0183-customers-who-never-order/) | Easy |
 | [1280-students-and-examinations](https://github.com/AnishNehete/Leet-Code-Python-Grind/tree/main/1280-students-and-examinations/) | Easy |
 | [1527-patients-with-a-condition](https://github.com/AnishNehete/Leet-Code-Python-Grind/tree/main/1527-patients-with-a-condition/) | Easy |
